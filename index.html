@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master the Canvas | Virtual Art Workshop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .heading-font { font-family: 'Playfair Display', serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <header class="gradient-bg text-white py-16 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="uppercase tracking-widest text-sm text-indigo-300 font-semibold">Live Interactive Session</span>
+            <h1 class="heading-font text-5xl md:text-6xl mt-4 mb-6">Master the Canvas: <br>A Virtual Art Journey</h1>
+            <p class="text-lg text-slate-300 mb-8 max-w-2xl mx-auto">Unlock your creative potential from the comfort of home. Join Artist [Artist Name] for a deep dive into modern techniques and soulful expression.</p>
+        </div>
+    </header>
+
+    <section class="bg-indigo-600 text-white py-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <span class="text-sm uppercase font-medium">Limited Offer:</span>
+                <span class="text-2xl font-bold">₹500</span>
+                <span class="text-slate-300 line-through text-sm">₹1500</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="text-sm font-medium">Offer ends in:</span>
+                <div id="timer" class="font-mono text-xl font-bold bg-indigo-800 px-4 py-1 rounded">
+                    00:00:00
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        <section class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-slate-800">Workshop Details & Contact</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-4 border-l-4 border-indigo-500 bg-slate-50">
+                    <p class="text-xs text-slate-500 uppercase font-bold">Mobile</p>
+                    <p class="font-semibold">+91 98765 43210</p>
+                </div>
+                <div class="p-4 border-l-4 border-indigo-500 bg-slate-50">
+                    <p class="text-xs text-slate-500 uppercase font-bold">Email</p>
+                    <p class="font-semibold">hello@artistname.com</p>
+                </div>
+                <div class="p-4 border-l-4 border-indigo-500 bg-slate-50">
+                    <p class="text-xs text-slate-500 uppercase font-bold">Instagram</p>
+                    <p class="font-semibold">@ArtistHandle</p>
+                </div>
+                </div>
+        </section>
+
+        <section class="bg-white rounded-2xl p-8 shadow-xl border border-slate-100">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold text-slate-800">Secure Your Spot</h2>
+                <p class="text-slate-500 mt-2">Fill in your details to register via WhatsApp</p>
+            </div>
+
+            <form id="registrationForm" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Full Name *</label>
+                    <input type="text" id="userName" required placeholder="Enter your name"
+                        class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Mobile Number *</label>
+                        <input type="tel" id="userMobile" required placeholder="10-digit number"
+                            class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Email ID *</label>
+                        <input type="email" id="userEmail" required placeholder="Email address"
+                            class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                    </div>
+                </div>
+
+                <button type="submit" 
+                    class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-lg shadow-lg transform transition hover:-translate-y-1 active:scale-95 flex items-center justify-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.17-.478 1.335-.94.167-.461.167-.856.118-.94-.05-.084-.19-.133-.38-.232z"/>
+                    </svg>
+                    Register via WhatsApp
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <script>
+        // 1. Countdown Timer Logic
+        function startTimer(duration, display) {
+            let timer = duration, hours, minutes, seconds;
+            setInterval(function () {
+                hours = parseInt(timer / 3600, 10);
+                minutes = parseInt((timer % 3600) / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = hours + ":" + minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = duration; // Reset for demo purposes
+                }
+            }, 1000);
+        }
+
+        window.onload = function () {
+            let twentyFourHours = 60 * 60 * 24;
+            let display = document.querySelector('#timer');
+            startTimer(twentyFourHours, display);
+        };
+
+        // 2. WhatsApp Redirection Logic
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Replace with your actual WhatsApp Number
+            const targetMobile = "919876543210"; 
+            
+            const name = document.getElementById('userName').value;
+            const mobile = document.getElementById('userMobile').value;
+            const email = document.getElementById('userEmail').value;
+
+            // Formatted Message (Using URL Encoding)
+            // *text* makes it bold in WhatsApp
+            const message = `Hi! I'm interested in joining the Virtual Art Workshop.\n\n` +
+                          `These are my details:\n` +
+                          `*Name:* ${name}\n` +
+                          `*Mobile:* ${mobile}\n` +
+                          `*Email:* ${email}`;
+
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/${targetMobile}?text=${encodedMessage}`;
+
+            window.location.href = whatsappUrl;
+        });
+    </script>
+
+</body>
+</html>
